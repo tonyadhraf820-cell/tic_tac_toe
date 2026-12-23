@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.wrapper {
+  height: 100vh;
+  position: relative;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.winningLine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.winningLine line {
+  stroke-width: 6px;
+  stroke: red;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  align-content: center;
+  margin: 20px 0;
+}
+
+.board div {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 100px;
+}
+button.reset {
+  padding: 20px 30px;
+  border-radius: 6px;
+  font-size: 24px;
+  cursor: pointer;
+}
+.gameMessage {
+  font-size: 42px;
+  font-weight: bold;
+  color: red;
+}
